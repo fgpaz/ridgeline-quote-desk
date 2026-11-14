@@ -1,0 +1,14 @@
+schema: executor-observed/v0
+date: "2026-11-14"
+setup_status: current
+kernel_sha: "2bc21593ae4d43ea77c342552a6aa18bca249558"
+checks:
+  sync_install: fresh
+  preflight_setup: PASS
+  render: PASS
+  twin_kernel_version: "2bc21593"
+  doctor: informative_missing_product_layers
+  scaffold: created
+  scan_deprecations_active: 0
+  pre_push_guard: PASS
+note: "No kernel script emits this file. Recorded from the commands ae-setup names."

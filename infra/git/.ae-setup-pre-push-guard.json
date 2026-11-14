@@ -1,0 +1,12 @@
+{
+  "schema": "ae-pre-push-guard-install/v1",
+  "source_repository": "git@github.com:fgpaz/ae-kernel.git",
+  "kernel_sha": "2bc21593ae4d43ea77c342552a6aa18bca249558",
+  "files": {
+    "infra/git/Invoke-PrePushGuard.ps1": "15adb4820112a44565eb21adc9b3460ea5baef0e31893b828c6959f91df665fb"
+  },
+  "gitleaks": {
+    "state": "installed",
+    "sha256": "27630a96d6c55755cc37620f3933d5cab94b1eb78a726a32e11212972525d76e"
+  }
+}
